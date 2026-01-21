@@ -1,0 +1,30 @@
+# .gitignore for Prepify
+
+# Local properties
+local.properties
+
+# Gradle files
+.gradle/
+build/
+*.apk
+*.aar
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Firebase
+google-services.json
+
+# Misc
+*.class
+*.jar
+
+
+*.hprof
